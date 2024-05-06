@@ -1,0 +1,13 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\intermediate\\build\\win64\\unrealeditor\\inc\\duel\\uht\\duel.init.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\intermediate\\build\\win64\\x64\\dueleditor\\development\\engine\\sharedpch.engine.cpp20.h.pch",
+        "Includes": [
+            "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\duel\\definitions.duel.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

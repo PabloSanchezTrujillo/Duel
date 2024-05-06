@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\Duel.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Duel.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\DuelEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.vsconfig" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\Duel">
+      <UniqueIdentifier>{52660ED4-A705-3BFB-991F-705170B0C5D0}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Duel\Duel.Build.cs">
+      <Filter>Source\Duel</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\Duel\Duel.cpp">
+      <Filter>Source\Duel</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Duel\Duel.h">
+      <Filter>Source\Duel</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Duel\DuelCharacter.cpp">
+      <Filter>Source\Duel</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Duel\DuelCharacter.h">
+      <Filter>Source\Duel</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Duel\DuelGameMode.cpp">
+      <Filter>Source\Duel</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Duel\DuelGameMode.h">
+      <Filter>Source\Duel</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Duel\DuelPlayerController.cpp">
+      <Filter>Source\Duel</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Duel\DuelPlayerController.h">
+      <Filter>Source\Duel</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Duel\DuelProjectile.cpp">
+      <Filter>Source\Duel</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Duel\DuelProjectile.h">
+      <Filter>Source\Duel</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Duel\Revolver.cpp">
+      <Filter>Source\Duel</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Duel\Revolver.h">
+      <Filter>Source\Duel</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Duel\TP_PickUpComponent.cpp">
+      <Filter>Source\Duel</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Duel\TP_PickUpComponent.h">
+      <Filter>Source\Duel</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Duel\TP_WeaponComponent.cpp">
+      <Filter>Source\Duel</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Duel\TP_WeaponComponent.h">
+      <Filter>Source\Duel</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

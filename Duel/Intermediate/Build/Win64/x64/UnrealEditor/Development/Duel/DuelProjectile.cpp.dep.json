@@ -1,0 +1,23 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\source\\duel\\duelprojectile.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\intermediate\\build\\win64\\x64\\dueleditor\\development\\engine\\sharedpch.engine.cpp20.h.pch",
+        "Includes": [
+            "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\duel\\definitions.duel.h",
+            "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\source\\duel\\duelprojectile.h",
+            "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\intermediate\\build\\win64\\unrealeditor\\inc\\duel\\uht\\duelprojectile.generated.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\gameframework\\projectilemovementcomponent.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\gameframework\\movementcomponent.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\movementcomponent.generated.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\projectilemovementcomponent.generated.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\components\\spherecomponent.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\components\\shapecomponent.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\shapecomponent.generated.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\spherecomponent.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

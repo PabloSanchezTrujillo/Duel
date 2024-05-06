@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\intermediate\\build\\win64\\unrealeditor\\inc\\duel\\uht\\tp_weaponcomponent.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\intermediate\\build\\win64\\x64\\dueleditor\\development\\engine\\sharedpch.engine.cpp20.h.pch",
+        "Includes": [
+            "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\duel\\definitions.duel.h",
+            "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\source\\duel\\tp_weaponcomponent.h",
+            "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\intermediate\\build\\win64\\unrealeditor\\inc\\duel\\uht\\tp_weaponcomponent.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

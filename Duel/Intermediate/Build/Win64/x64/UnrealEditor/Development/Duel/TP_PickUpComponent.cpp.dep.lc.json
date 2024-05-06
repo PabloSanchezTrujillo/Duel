@@ -1,0 +1,29 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\source\\duel\\tp_pickupcomponent.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\intermediate\\build\\win64\\x64\\dueleditor\\development\\engine\\sharedpch.engine.cpp20.h.pch",
+        "Includes": [
+            "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\duel\\definitions.duel.h",
+            "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\source\\duel\\tp_pickupcomponent.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\components\\spherecomponent.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\components\\shapecomponent.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\shapecomponent.generated.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\spherecomponent.generated.h",
+            "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\source\\duel\\duelcharacter.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\gameframework\\character.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\gameframework\\charactermovementreplication.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\source\\runtime\\experimental\\iris\\core\\public\\iris\\serialization\\irisobjectreferencepackagemap.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\iriscore\\uht\\irisobjectreferencepackagemap.generated.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\charactermovementreplication.generated.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\source\\runtime\\engine\\classes\\gameframework\\rootmotionsource.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\rootmotionsource.generated.h",
+            "d:\\program files (x86)\\unreal\\ue_5.3\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\character.generated.h",
+            "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\intermediate\\build\\win64\\unrealeditor\\inc\\duel\\uht\\duelcharacter.generated.h",
+            "d:\\pablitopc\\proyectos\\duel\\duel\\duel\\intermediate\\build\\win64\\unrealeditor\\inc\\duel\\uht\\tp_pickupcomponent.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

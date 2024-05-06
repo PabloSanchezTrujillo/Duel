@@ -1,0 +1,18 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"D:/PablitoPC/Proyectos/Duel/Duel/Duel/Content/Levels/Testing.umap",
+				"D:/PablitoPC/Proyectos/Duel/Duel/Duel/Content/Blueprints/BP_Revolver.uasset",
+				"D:/PablitoPC/Proyectos/Duel/Duel/Duel/Content/GameModes/GM_DuelGameMode.uasset",
+				"D:/PablitoPC/Proyectos/Duel/Duel/Duel/Content/InputActions/IA_RevolverHammer.uasset",
+				"D:/PablitoPC/Proyectos/Duel/Duel/Duel/Content/InputActions/IA_RevolverShoot.uasset",
+				"D:/PablitoPC/Proyectos/Duel/Duel/Duel/Content/InputActions/IA_RevolverBreath.uasset",
+				"D:/PablitoPC/Proyectos/Duel/Duel/Duel/Content/InputActions/IMC_RevolverActions.uasset"
+			]
+		}
+	]
+}

@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Duel",
+			"Path": "..\\Source\\Duel.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "DuelEditor",
+			"Path": "..\\Source\\DuelEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

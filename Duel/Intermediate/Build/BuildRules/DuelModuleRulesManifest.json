@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"D:\\PablitoPC\\Proyectos\\Duel\\Duel\\Duel\\Source\\Duel\\Duel.Build.cs",
+		"D:\\PablitoPC\\Proyectos\\Duel\\Duel\\Duel\\Source\\Duel.Target.cs",
+		"D:\\PablitoPC\\Proyectos\\Duel\\Duel\\Duel\\Source\\DuelEditor.Target.cs"
+	],
+	"EngineVersion": "5.3.2"
+}
