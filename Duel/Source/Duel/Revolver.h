@@ -22,7 +22,7 @@ public:
 	float MaxHammerAngle;
 
 	bool ReadyToShoot;
-	
+
 	// Sets default values for this pawn's properties
 	ARevolver();
 
@@ -30,7 +30,7 @@ protected:
 	// Called when the game starts or when spawned
 	virtual void BeginPlay() override;
 
-public:	
+public:
 	// Called every frame
 	virtual void Tick(float DeltaTime) override;
 
@@ -41,5 +41,8 @@ public:
 	void HammerAction(float ActionValue, UStaticMeshComponent* Pivot);
 
 	UFUNCTION(BlueprintCallable)
-	void Shoot();
+	void ResetHammer(UStaticMeshComponent* Pivot, bool HardReset);
+
+	UFUNCTION(BlueprintCallable)
+	bool Shoot(UStaticMeshComponent* Pivot);
 };

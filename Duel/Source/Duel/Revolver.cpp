@@ -37,7 +37,7 @@ void ARevolver::HammerAction(float ActionValue, UStaticMeshComponent* Pivot)
 {
 	float clampedValue = FMath::Clamp(ActionValue, 0, 1);
 
-	if (clampedValue > JoystickBlindAngle)
+	if (clampedValue > JoystickBlindAngle && !ReadyToShoot)
 	{
 		float lerpValue = FMath::Lerp(MinHammerAngle, MaxHammerAngle, clampedValue);
 		FRotator rotator = FRotator(lerpValue, 0, 0);
@@ -46,8 +46,7 @@ void ARevolver::HammerAction(float ActionValue, UStaticMeshComponent* Pivot)
 		{
 			Pivot->SetRelativeRotation(rotator);
 
-			FString debugMessage = FString::SanitizeFloat(lerpValue);
-			GEngine->AddOnScreenDebugMessage(-1, 1, FColor::Cyan, debugMessage);
+			GEngine->AddOnScreenDebugMessage(-1, 1, FColor::Cyan, FString::SanitizeFloat(lerpValue));
 
 			// Hammer has reached the maximum value
 			if (lerpValue == MaxHammerAngle)
@@ -62,12 +61,24 @@ void ARevolver::HammerAction(float ActionValue, UStaticMeshComponent* Pivot)
 	}
 }
 
-void ARevolver::Shoot()
+void ARevolver::ResetHammer(UStaticMeshComponent* Pivot, bool HardReset)
+{
+	if (!ReadyToShoot || HardReset)
+	{
+		Pivot->SetRelativeRotation(FRotator::ZeroRotator);
+	}
+}
+
+bool ARevolver::Shoot(UStaticMeshComponent* Pivot)
 {
 	if (ReadyToShoot)
 	{
+		ReadyToShoot = false;
+		ResetHammer(Pivot, true);
 		GEngine->AddOnScreenDebugMessage(-1, 1, FColor::Green, TEXT("SHOOT!"));
+
+		return true;
 	}
 
-	ReadyToShoot = false;
+	return false;
 }
