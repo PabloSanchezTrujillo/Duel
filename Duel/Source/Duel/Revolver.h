@@ -12,6 +12,17 @@ class DUEL_API ARevolver : public APawn
 	GENERATED_BODY()
 
 public:
+	UPROPERTY(BlueprintReadOnly)
+	float JoystickBlindAngle;
+
+	UPROPERTY(BlueprintReadOnly)
+	float MinHammerAngle;
+
+	UPROPERTY(BlueprintReadOnly)
+	float MaxHammerAngle;
+
+	bool ReadyToShoot;
+	
 	// Sets default values for this pawn's properties
 	ARevolver();
 
@@ -26,4 +37,9 @@ public:
 	// Called to bind functionality to input
 	virtual void SetupPlayerInputComponent(class UInputComponent* PlayerInputComponent) override;
 
+	UFUNCTION(BlueprintCallable)
+	void HammerAction(float ActionValue, UStaticMeshComponent* Pivot);
+
+	UFUNCTION(BlueprintCallable)
+	void Shoot();
 };

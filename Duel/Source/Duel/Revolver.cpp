@@ -6,29 +6,68 @@
 // Sets default values
 ARevolver::ARevolver()
 {
- 	// Set this pawn to call Tick() every frame.  You can turn this off to improve performance if you don't need it.
+	// Set this pawn to call Tick() every frame.  You can turn this off to improve performance if you don't need it.
 	PrimaryActorTick.bCanEverTick = true;
 
+	JoystickBlindAngle = 0.03f;
+	MinHammerAngle = 0;
+	MaxHammerAngle = 70;
+	ReadyToShoot = false;
 }
 
 // Called when the game starts or when spawned
 void ARevolver::BeginPlay()
 {
 	Super::BeginPlay();
-	
 }
 
 // Called every frame
 void ARevolver::Tick(float DeltaTime)
 {
 	Super::Tick(DeltaTime);
-
 }
 
 // Called to bind functionality to input
 void ARevolver::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
 {
 	Super::SetupPlayerInputComponent(PlayerInputComponent);
-
 }
 
+void ARevolver::HammerAction(float ActionValue, UStaticMeshComponent* Pivot)
+{
+	float clampedValue = FMath::Clamp(ActionValue, 0, 1);
+
+	if (clampedValue > JoystickBlindAngle)
+	{
+		float lerpValue = FMath::Lerp(MinHammerAngle, MaxHammerAngle, clampedValue);
+		FRotator rotator = FRotator(lerpValue, 0, 0);
+
+		if (Pivot != nullptr)
+		{
+			Pivot->SetRelativeRotation(rotator);
+
+			FString debugMessage = FString::SanitizeFloat(lerpValue);
+			GEngine->AddOnScreenDebugMessage(-1, 1, FColor::Cyan, debugMessage);
+
+			// Hammer has reached the maximum value
+			if (lerpValue == MaxHammerAngle)
+			{
+				ReadyToShoot = true;
+			}
+		}
+		else
+		{
+			GEngine->AddOnScreenDebugMessage(-1, 3, FColor::Red, TEXT("Hammer Pivot not found!"));
+		}
+	}
+}
+
+void ARevolver::Shoot()
+{
+	if (ReadyToShoot)
+	{
+		GEngine->AddOnScreenDebugMessage(-1, 1, FColor::Green, TEXT("SHOOT!"));
+	}
+
+	ReadyToShoot = false;
+}
