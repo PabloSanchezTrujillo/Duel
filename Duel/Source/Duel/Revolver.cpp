@@ -36,11 +36,11 @@ void ARevolver::SetupPlayerInputComponent(UInputComponent* PlayerInputComponent)
 
 void ARevolver::HammerAction(float ActionValue, UStaticMeshComponent* Pivot)
 {
-	float clampedValue = FMath::Clamp(ActionValue, 0, 1);
+	float ClampedValue = FMath::Clamp(ActionValue, 0, 1);
 
-	if (clampedValue > JoystickBlindAngle && !ReadyToShoot)
+	if (ClampedValue > JoystickBlindAngle && !ReadyToShoot)
 	{
-		float lerpValue = FMath::Lerp(MinHammerAngle, MaxHammerAngle, clampedValue);
+		float lerpValue = FMath::Lerp(MinHammerAngle, MaxHammerAngle, ClampedValue);
 		FRotator rotator = FRotator(lerpValue, 0, 0);
 
 		if (Pivot != nullptr)
@@ -77,7 +77,11 @@ bool ARevolver::Shoot(UStaticMeshComponent* Pivot)
 		ReadyToShoot = false;
 		ResetHammer(Pivot, true);
 		HasShot = true;
-		DuelResult = (Enemy->HasShot) ? "Duel Lost" : "Duel Won";
+
+		if (Enemy != nullptr)
+		{
+			DuelResult = (Enemy->HasShot) ? "Duel Lost" : "Duel Won";
+		}
 
 		return HasShot;
 	}
