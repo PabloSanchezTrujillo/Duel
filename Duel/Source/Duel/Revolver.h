@@ -3,6 +3,7 @@
 #pragma once
 
 #include "CoreMinimal.h"
+#include "Enemy.h"
 #include "GameFramework/Pawn.h"
 #include "Revolver.generated.h"
 
@@ -21,7 +22,12 @@ public:
 	UPROPERTY(BlueprintReadOnly)
 	float MaxHammerAngle;
 
+	UPROPERTY(BlueprintReadOnly)
+	FString DuelResult;
+
 	bool ReadyToShoot;
+	bool HasShot;
+	AEnemy* Enemy;
 
 	// Sets default values for this pawn's properties
 	ARevolver();
@@ -36,6 +42,9 @@ public:
 
 	// Called to bind functionality to input
 	virtual void SetupPlayerInputComponent(class UInputComponent* PlayerInputComponent) override;
+
+	UFUNCTION(BlueprintImplementableEvent)
+	void ShowDeathScreenEvent();
 
 	UFUNCTION(BlueprintCallable)
 	void HammerAction(float ActionValue, UStaticMeshComponent* Pivot);

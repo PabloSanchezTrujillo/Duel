@@ -13,6 +13,7 @@ ARevolver::ARevolver()
 	MinHammerAngle = 0;
 	MaxHammerAngle = 70;
 	ReadyToShoot = false;
+	HasShot = false;
 }
 
 // Called when the game starts or when spawned
@@ -75,10 +76,11 @@ bool ARevolver::Shoot(UStaticMeshComponent* Pivot)
 	{
 		ReadyToShoot = false;
 		ResetHammer(Pivot, true);
-		GEngine->AddOnScreenDebugMessage(-1, 1, FColor::Green, TEXT("SHOOT!"));
+		HasShot = true;
+		DuelResult = (Enemy->HasShot) ? "Duel Lost" : "Duel Won";
 
-		return true;
+		return HasShot;
 	}
 
-	return false;
+	return HasShot;
 }

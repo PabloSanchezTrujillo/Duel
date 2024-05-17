@@ -1,0 +1,2 @@
+Cuando el enemigo dispara, permitir que el jugador pueda disparar o deshabilitar sus inputs??
+(Hay un tiempo de suspense después del primer disparo hasta que sale si has ganado o no el duelo, si dejamos que el jugador pueda disparar y los dos disparos suenan muy próximos da ese toque de suspense de quien habrá ganado)
