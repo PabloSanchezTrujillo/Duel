@@ -14,10 +14,11 @@ class DUEL_API AEnemy : public AActor
 public:
 	bool HasShot;
 
-	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	UPROPERTY(EditAnywhere, BlueprintReadWrite,
+		meta=(ToolTip="MinShootTimer = Number of steps + Countdown time + Time"))
 	float MinShootTimer;
 
-	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, meta=(ToolTip="MaxShootTimer = MinShootTimer + Time"))
 	float MaxShootTimer;
 
 	UPROPERTY(EditAnywhere)
