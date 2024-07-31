@@ -25,6 +25,9 @@ public:
 	UPROPERTY(BlueprintReadOnly)
 	FString DuelResult;
 
+	UPROPERTY(EditAnywhere, BlueprintReadWrite)
+	int BulletsLeft;
+
 	bool ReadyToShoot;
 	bool HasShot;
 	AEnemy* Enemy;

@@ -71,19 +71,23 @@ void ARevolver::ResetHammer(UStaticMeshComponent* Pivot, bool HardReset)
 
 bool ARevolver::Shoot(UStaticMeshComponent* Pivot)
 {
-	if (ReadyToShoot)
+	HasShot = false;
+
+	if (ReadyToShoot && BulletsLeft > 0)
 	{
-		ReadyToShoot = false;
-		ResetHammer(Pivot, true);
+		GEngine->AddOnScreenDebugMessage(-1, 3, FColor::Red, TEXT("Shoot!"));
+
 		HasShot = true;
+		BulletsLeft--;
 
 		if (Enemy != nullptr)
 		{
 			DuelResult = (Enemy->HasShot) ? "Duel Lost" : "Duel Won";
 		}
-
-		return HasShot;
 	}
+
+	ReadyToShoot = false;
+	ResetHammer(Pivot, true);
 
 	return HasShot;
 }
